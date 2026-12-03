@@ -4,6 +4,10 @@
 
 const siteUpdates = [
    {
+        date: "2026-12-03",
+        text: "Replaced the on-the-fly CV generator pages with a single static bilingual PDF. About now links directly to the PDF, and the old CV pages redirect to it; the generator script is kept but no longer invoked.",
+   },
+   {
         date: "2026-11-26",
         text: "Added a new award (The 18th Chinese Mathematics Competitions, Category A — Provincial 3rd Prize, Jiangsu) to the Awards & Honors section on the About page, which feeds both the About page and the CV generator.",
     },

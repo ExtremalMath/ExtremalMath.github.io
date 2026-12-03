@@ -4,8 +4,9 @@
 //
 // 本文件是这两块内容的【唯一数据源】：
 //   - about.html 通过内联渲染脚本读取 aboutData，动态生成对应板块的 DOM；
-//   - cv-pdf-generator/cv-generator.js 在抓取「生成 CV」时同样读取 aboutData，
-//     以保证 About 页面与 CV 的展示内容始终一致。
+//   - cv-pdf-generator/cv-generator.js 原在「现场生成 CV」时读取 aboutData；
+//     该流程已停用，当前 CV 为静态 PDF（cv-pdf-generator/2026_12_academic_cv.pdf），
+//     本文件仍为 About 页研究兴趣与奖项的唯一数据源。
 //
 // 因此：日后只需修改本文件（researchInterests / awards 两个数组）即可更新
 // 两处展示，无需改动 about.html 的结构或 cv-generator.js 的抽取逻辑。
