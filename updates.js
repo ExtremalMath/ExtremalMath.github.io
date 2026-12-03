@@ -5,7 +5,7 @@
 const siteUpdates = [
    {
         date: "2026-12-03",
-        text: "Replaced the on-the-fly CV generator pages with a single static bilingual PDF. About now links directly to the PDF, and the old CV pages redirect to it. Added a Peeling an Apple entry with a picture link to the Handmade page.",
+        text: "Replaced the on-the-fly CV generator pages with a single static bilingual PDF. About now links directly to the PDF, and the old CV pages redirect to it. Added a Peeling an Apple entry with a picture link to the Handmade page, and a German motto to Study Materials.",
    },
    {
         date: "2026-11-26",
