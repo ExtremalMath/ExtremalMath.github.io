@@ -4,6 +4,10 @@
 
 const siteUpdates = [
    {
+        date: "2026-12-04",
+        text: "Added the December 2026 edition of my Partial Differential Equations course notes to the Notes page and the PDE course page. The notes cover the heat equation and the harmonic equation, with separation of variables, Fourier transforms, maximum principles and Green's functions.",
+   },
+   {
         date: "2026-12-03",
         text: "Replaced the on-the-fly CV generator pages with a single static bilingual PDF. About now links directly to the PDF, and the old CV pages redirect to it. Added a Peeling an Apple entry with a picture link to the Handmade page, and a German motto to Study Materials.",
    },
