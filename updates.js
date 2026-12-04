@@ -5,7 +5,7 @@
 const siteUpdates = [
    {
         date: "2026-12-04",
-        text: "Added the December 2026 edition of my Partial Differential Equations course notes to the Notes page and the PDE course page. The notes cover the heat equation and the harmonic equation, with separation of variables, Fourier transforms, maximum principles and Green's functions.",
+        text: "Added the December 2026 edition of my Partial Differential Equations course notes to the Notes page and the PDE course page. The notes cover the heat equation and the harmonic equation, with separation of variables, Fourier transforms, maximum principles and Green's functions. The PDF is also compressed to 0.5 MB for faster loading.",
    },
    {
         date: "2026-12-03",
