@@ -4,6 +4,10 @@
 
 const siteUpdates = [
    {
+        date: "2026-12-05",
+        text: "Updated the Partial Differential Equations course notes to the December 5 edition, with expanded heat-equation well-posedness sections. The Notes page and PDE course page now point to the new 26-page PDF.",
+   },
+   {
         date: "2026-12-04",
         text: "Added the December 2026 edition of my Partial Differential Equations course notes to the Notes page and the PDE course page. The notes cover the heat equation and the harmonic equation, with separation of variables, Fourier transforms, maximum principles and Green's functions. The PDF is also compressed to 0.5 MB for faster loading.",
    },
