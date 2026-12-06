@@ -5,7 +5,7 @@
 const siteUpdates = [
    {
         date: "2026-12-06",
-        text: "Added the 高等数学知识库 (Pkmer-Math) entry to the Math Tools Site section of Academic Sites, with a short Chinese description of its plain-language coverage of calculus.",
+        text: "Added the 高等数学知识库 (Pkmer-Math) entry to Academic Sites, and posted 16-page reading notes on Brezis and Evans — an introduction to functional analysis, PDEs and variational calculus — on the Notes page.",
    },
    {
         date: "2026-12-05",
