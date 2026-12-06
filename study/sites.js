@@ -65,6 +65,13 @@ const SITES = [
     desc: "On-Line Encyclopedia of Integer Sequences",
     note: ""
   },
+  {
+    category: "Math Tools Site",
+    name: "高等数学知识库",
+    url: "https://pkm-er.github.io/Pkmer-Math/",
+    desc: "以通俗易懂的语言梳理高等数学的主要知识点",
+    note: ""
+  },
 
   // ── Math Q&A Forum ──────────────────────────────────────────────────────
   {

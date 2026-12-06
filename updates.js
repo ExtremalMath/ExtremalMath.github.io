@@ -4,6 +4,10 @@
 
 const siteUpdates = [
    {
+        date: "2026-12-06",
+        text: "Added the 高等数学知识库 (Pkmer-Math) entry to the Math Tools Site section of Academic Sites, with a short Chinese description of its plain-language coverage of calculus.",
+   },
+   {
         date: "2026-12-05",
         text: "Updated the Partial Differential Equations course notes to the December 5 edition, with expanded heat-equation well-posedness sections. The Notes page and PDE course page now point to the new 26-page PDF.",
    },
