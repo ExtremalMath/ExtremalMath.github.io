@@ -4,8 +4,12 @@
 
 const siteUpdates = [
    {
+        date: "2026-12-08",
+        text: "Updated the Brezis and Evans reading notes to a 22-page edition, with a reorganized chapter structure and a new chapter on basic definitions and properties.",
+   },
+   {
         date: "2026-12-06",
-        text: "Added the 高等数学知识库 (Pkmer-Math) entry to Academic Sites, and posted 16-page reading notes on Brezis and Evans — an introduction to functional analysis, PDEs and variational calculus — on the Notes page.",
+        text: "Added the 高等数学知识库 (Pkmer-Math) entry to Academic Sites, and posted reading notes on Brezis and Evans — an introduction to functional analysis, PDEs and variational calculus — on the Notes page.",
    },
    {
         date: "2026-12-05",
