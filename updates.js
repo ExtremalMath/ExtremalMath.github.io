@@ -4,6 +4,10 @@
 
 const siteUpdates = [
    {
+        date: "2026-12-09",
+        text: "Added a Solutions page under Study Materials, with worked solutions to Numerical Analysis homework on Newton's method and direct methods for linear systems.",
+   },
+   {
         date: "2026-12-08",
         text: "Updated the Brezis and Evans reading notes to a 22-page edition, with a reorganized chapter structure and a new chapter on basic definitions and properties.",
    },
