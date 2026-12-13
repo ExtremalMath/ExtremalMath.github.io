@@ -5,6 +5,10 @@
 const siteUpdates = [
    {
         date: "2026-12-13",
+        text: "Added solution notes for Exercise 3.2.4 of Finite Fields and Their Applications (Feng & Liao) on the Homework page, factoring x^22 + 1 into irreducible polynomials in F2[x].",
+   },
+   {
+        date: "2026-12-13",
         text: "Expanded the Partial Differential Equations course notes to a 32-page edition, adding eigenvalue problems for the harmonic equation and a chapter on the classification of second-order linear PDEs. The Notes and PDE course pages now describe the full contents.",
    },
    {
