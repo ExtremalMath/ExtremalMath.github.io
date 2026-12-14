@@ -4,6 +4,10 @@
 
 const siteUpdates = [
    {
+        date: "2026-12-14",
+        text: "Added solution notes for Exercises 4.1.1 and 4.1.2 of Finite Fields and Their Applications (Feng & Liao) on the Homework page, counting affine lines in F2^2 and through the origin in F2^3. Reorganized notes/ into homework/ and note/ subfolders, grouping exercise solutions and study notes separately; all links and the File Migration Log were updated to the new paths.",
+   },
+   {
         date: "2026-12-13",
         text: "Added solution notes for Exercise 3.2.4 of Finite Fields and Their Applications (Feng & Liao) on the Homework page, factoring x^22 + 1 into irreducible polynomials in F2[x]. Also expanded the Partial Differential Equations course notes to a 32-page edition, adding eigenvalue problems for the harmonic equation and a chapter on the classification of second-order linear PDEs; the Notes and PDE course pages now describe the full contents.",
    },
